@@ -48,8 +48,11 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
   const [items, setItems] = useState<CartItem[]>([]);
   const [ready, setReady] = useState(false);
 
-  // Hydrate from localStorage after mount.
+  // Hydrate from localStorage after mount. SSR and the first client render
+  // must both produce an empty cart to avoid a hydration mismatch, so this
+  // sync genuinely belongs in an effect (external system → React state).
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setItems(readStorage());
     setReady(true);
   }, []);
