@@ -1,0 +1,21 @@
+{
+  "slug": "vattenflaska-05l",
+  "name": "Vattenflaska 0,5 l",
+  "category": "vattenflaskor",
+  "price_sek": 129,
+  "compare_at_sek": null,
+  "images": [],
+  "short": "Tät och återanvändbar vattenflaska på en halvliter, lätt att packa i ryggsäcken.",
+  "description_md": "En vattenflaska som klarar både skoldagen och träningen. Locket är helt tätt så att inget läcker i väskan, och den breda öppningen gör den enkel att fylla och rengöra.\n\nFlaskan är BPA-fri och tål att användas dag efter dag.\n\n- Helt tätt lock\n- BPA-fri\n- Bred öppning – lätt att fylla och diska\n- Passar de flesta flaskhållare",
+  "specs": {
+    "Volym": "0,5 l",
+    "Material": "BPA-fri tritan",
+    "Lock": "Tätt skruvlock",
+    "Vikt": "110 g"
+  },
+  "stock": "in_stock",
+  "seo": {
+    "title": "Vattenflaska 0,5 l – tät och BPA-fri",
+    "description": "Tät, återanvändbar och BPA-fri vattenflaska på 0,5 liter för skola och träning. Fri frakt över 499 kr och 14 dagars ångerrätt."
+  }
+}

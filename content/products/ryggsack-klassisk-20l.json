@@ -1,0 +1,21 @@
+{
+  "slug": "ryggsack-klassisk-20l",
+  "name": "Klassisk ryggsäck 20 l",
+  "category": "ryggsackar",
+  "price_sek": 499,
+  "compare_at_sek": null,
+  "images": [],
+  "short": "Slitstark skolryggsäck med vadderat datorfack och ergonomiska axelremmar.",
+  "description_md": "En genomtänkt ryggsäck för hela skolåret. Huvudfacket rymmer pärmar och böcker i A4-format, och det vadderade datorfacket skyddar en laptop upp till 15 tum. De ergonomiska axelremmarna och det luftiga ryggpartiet gör att den sitter bekvämt även på vägen till och från skolan.\n\nMaterialet är vatten­avvisande och lätt att torka av, så väskan håller sig fin dag efter dag.\n\n- Vadderat datorfack (upp till 15\")\n- Ergonomiska, justerbara axelremmar\n- Vattenavvisande och slitstarkt yttertyg\n- Rymligt huvudfack i A4-format",
+  "specs": {
+    "Volym": "20 l",
+    "Material": "Återvunnen polyester",
+    "Datorfack": "Upp till 15 tum",
+    "Vikt": "620 g"
+  },
+  "stock": "in_stock",
+  "seo": {
+    "title": "Klassisk ryggsäck 20 l – skolryggsäck med datorfack",
+    "description": "Slitstark skolryggsäck på 20 liter med vadderat datorfack och ergonomiska axelremmar. Fri frakt över 499 kr och 14 dagars ångerrätt."
+  }
+}
