@@ -4,6 +4,7 @@ import { ButtonLink } from "@/components/ui/button";
 import { ProductGrid } from "@/components/product-card";
 import { UspRow } from "@/components/usp-row";
 import { getAllProducts, getCategories } from "@/lib/products";
+import { STORE } from "@/lib/store";
 
 export default async function HomePage() {
   const [categories, products] = await Promise.all([
@@ -22,7 +23,7 @@ export default async function HomePage() {
               Inför skolstarten
             </span>
             <h1 className="text-4xl font-semibold leading-tight tracking-tight sm:text-5xl">
-              Allt inför skolstarten – noga utvalt
+              {STORE.tagline}
             </h1>
             <p className="max-w-md text-white/80">
               En liten, handplockad kollektion av ryggsäckar, pennfodral och

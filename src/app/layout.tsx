@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(STORE.url),
   title: {
     default: `${STORE.name} – skolstart och skolmaterial`,
-    template: `%s · ${STORE.name}`,
+    template: `%s – ${STORE.name}`,
   },
   description:
     "Noga utvald skolryggsäck, pennfodral och tillbehör inför skolstarten. Snabb leverans, 14 dagars ångerrätt och Klarna.",
@@ -23,6 +23,13 @@ export const metadata: Metadata = {
     type: "website",
     locale: "sv_SE",
     siteName: STORE.name,
+    title: `${STORE.name} – ${STORE.tagline}`,
+    description:
+      "Noga utvald skolryggsäck, pennfodral och tillbehör inför skolstarten.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `${STORE.name} – ${STORE.tagline}`,
   },
 };
 

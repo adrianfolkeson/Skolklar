@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Container } from "@/components/ui/container";
 import { PaymentLogos } from "@/components/payment-logos";
+import { Wordmark } from "@/components/wordmark";
 import { POLICY_LINKS } from "@/lib/links";
 import { STORE } from "@/lib/store";
 
@@ -10,7 +11,7 @@ export function SiteFooter() {
       <Container className="grid grid-cols-1 gap-8 py-12 sm:grid-cols-2 lg:grid-cols-4">
         {/* Company / legal identity */}
         <div className="space-y-2">
-          <p className="text-sm font-semibold text-ink">{STORE.name}</p>
+          <Wordmark className="h-6 text-primary" />
           <address className="text-sm not-italic text-ink-soft">
             {STORE.legalName}
             <br />

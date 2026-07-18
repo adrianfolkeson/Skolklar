@@ -2,8 +2,8 @@ import Link from "next/link";
 import { Container } from "@/components/ui/container";
 import { CartLink } from "@/components/cart-link";
 import { MobileNav } from "@/components/mobile-nav";
+import { Wordmark } from "@/components/wordmark";
 import { getCategories } from "@/lib/products";
-import { STORE } from "@/lib/store";
 
 export async function SiteHeader() {
   const categories = await getCategories();
@@ -17,9 +17,10 @@ export async function SiteHeader() {
       <Container className="flex h-16 items-center justify-between gap-4">
         <Link
           href="/"
-          className="text-lg font-semibold tracking-tight text-primary"
+          aria-label="Skolklar — till startsidan"
+          className="text-primary"
         >
-          {STORE.name}
+          <Wordmark />
         </Link>
 
         <nav className="hidden items-center gap-1 md:flex">

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 388 72" width="388" height="72" role="img" aria-label="Skolklar">
+  <!-- Option 3 — standalone symbol + wordmark. Rounded-square badge in the
+       primary color holding an accent checkmark; wordmark set beside it. -->
+  <rect x="0" y="8" width="56" height="56" rx="14" fill="#0e4a45"/>
+  <path d="M16 37 L26 47 L42 26" fill="none" stroke="#c0862b" stroke-width="5.5"
+        stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="72" y="50" font-family="var(--font-geist-sans), ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif"
+        font-size="52" font-weight="600" letter-spacing="-1.4" fill="#0e4a45">Skolklar</text>
+</svg>

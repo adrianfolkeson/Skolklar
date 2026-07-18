@@ -4,12 +4,13 @@
  * Values marked TODO-ADRIAN require real details before launch.
  */
 export const STORE = {
-  // TODO-ADRIAN: confirm the public store/brand name (placeholder below).
-  name: "Skolstart",
+  // Public store/brand name.
+  name: "Skolklar",
+  tagline: "Bli skolklar.",
   // Legal entity per project.md.
   legalName: "Aurora Ecom AB",
   orgNr: "TODO-ADRIAN", // e.g. "559123-4567"
-  email: "kundtjanst@example.se", // TODO-ADRIAN: real support inbox
+  email: "kundtjanst@skolklar.se",
   responseTime: "inom 24 timmar på vardagar",
   address: {
     line1: "TODO-ADRIAN Gatuadress 1", // TODO-ADRIAN: registered postal address
